@@ -376,7 +376,7 @@
         <p><a href="https://wa.me/5511972941253?text=Ol%C3%A1%2C%20Mar%C3%ADlia!%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">(11)&nbsp;97294-1253</a><span class="contact__sep" aria-hidden="true">|</span><a href="mailto:mariliamoraespsi@gmail.com" translate="no">mariliamoraespsi@gmail.com</a></p>
       </div>
       <div class="contact__legal">
-        <span>&copy; 2026 <span translate="no">Marília Moraes</span>, psicóloga clínica, CRP&nbsp;06/232946</span>
+        <span>&copy; <span data-year>2026</span> <span translate="no">Marília Moraes</span>, psicóloga clínica, CRP&nbsp;06/232946</span>
       </div>
     </div>
   </div>
@@ -472,6 +472,10 @@
     };
     requestAnimationFrame(step);
   });
+</script>
+<script>
+  // ano do copyright sempre atual (o 2026 escrito no HTML fica de reserva se o script não rodar)
+  document.querySelectorAll('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
 </script>
 </body>
 </html>
